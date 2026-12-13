@@ -65,6 +65,8 @@ jobs:
           CHECK_TIMEOUT: ${{ github.event.inputs.timeout || '25' }}
           MAX_CHECK_NODES: ${{ github.event.inputs.max_nodes || '150' }}
           CHECK_RETRIES: '1'
+          EDGE_HOSTS: "mfa.gov.ua:443,saas.sin.fan:443,store.ubi.com:443,openai.com:443,cf.0sm.com:443,www.shopify.com:443,cf.877774.xyz:443,cdns.doon.eu.org:443,cdn.664667.xyz:443,www.nexusmods.com:443,cf.090227.xyz:443,cloudflare.182682.xyz:443,cf.licdn.top:443,freeyx.cloudflare88.eu.org:443,bestcf.onecf.eu.org:443,icook.tw:443,www.visa.com.sg:443,www.csgo.com:443,ip.sb:443,www.cloudflare-cn.com:443,saas.sin.fan:8443,cf.090227.xyz:8443,cloudflare.182682.xyz:8443,cf.877774.xyz:8443,cf.0sm.com:8443,openai.com:8443,www.shopify.com:8443,www.visa.com.sg:8443,icook.tw:8443,ip.sb:8443,saas.sin.fan:2053,cf.090227.xyz:2053,cloudflare.182682.xyz:2053,cf.877774.xyz:2053,cf.0sm.com:2053,openai.com:2053,www.shopify.com:2053,www.visa.com.sg:2053,icook.tw:2053,ip.sb:2053,saas.sin.fan:2083,cf.090227.xyz:2083,cloudflare.182682.xyz:2083,cf.877774.xyz:2083,cf.0sm.com:2083,openai.com:2083,www.shopify.com:2083,www.visa.com.sg:2083,icook.tw:2083,ip.sb:2083"
+          EDGE_PER_NODE: '4'
           EDGE_PER_NODE: '3'
           MIN_SUCCESS_RATIO: '0'
         run: python vpngate.py
